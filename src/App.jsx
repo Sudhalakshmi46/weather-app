@@ -4,9 +4,9 @@ import PropTypes from 'prop-types';
 
 import searchIcon from './assets/search.jpg';
 import clearIcon from './assets/clear.jpg';
-import humidityIcon from './assets/humidity.jpg';
-import snowIcon from './assets/snow.jpg';
-import windIcon from './assets/wind.jpg';
+import humidityIcon from './assets/humidity.png';
+import snowIcon from './assets/snow.jpeg';
+import windIcon from './assets/wind.jpeg';
 
 import one_d from './assets/01d.jpeg';
 import one_n from './assets/01n.jpeg';
